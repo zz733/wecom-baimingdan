@@ -1,0 +1,14 @@
+# 二进制文件
+wecom-baimingdan
+wecom-baimingdan-linux-amd64
+wecom-baimingdan-windows-amd64.exe
+
+# 配置文件 (包含敏感信息)
+config.json
+
+# 日志文件
+*.log
+qywx.log
+
+# 操作系统文件
+.DS_Store
